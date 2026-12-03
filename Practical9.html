@@ -1,1 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal - UI/UX</title>
+<style>
+:root{--dark:#0f2a4a;--main:#1f5a96;--accent:#f5a623;--light:#eaf1f9;--ok:#2e8b57;--err:#c0392b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:var(--light);line-height:1.6;color:#222}
+header{background:var(--dark);color:#fff;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:10}
+header strong{font-size:1.2rem}
+nav a{color:#fff;text-decoration:none;margin-left:18px;padding:6px 4px;border-bottom:2px solid transparent;transition:.3s}
+nav a:hover{border-bottom-color:var(--accent)}
+.hero{background:linear-gradient(135deg,var(--main),#6610f2);color:#fff;text-align:center;padding:50px 20px}
+.hero h1{margin:0 0 8px}
+main{max-width:950px;margin:25px auto;padding:0 15px}
+section{background:#fff;padding:22px;margin-bottom:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+h2{margin-top:0;color:var(--dark);border-left:5px solid var(--accent);padding-left:12px}
+.cards{display:flex;gap:15px;flex-wrap:wrap}
+.card{flex:1;min-width:180px;border:1px solid #d6deea;border-radius:8px;padding:14px;text-align:center;transition:.3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 6px 12px rgba(0,0,0,.15)}
+.bar{height:8px;background:#e1e7f0;border-radius:4px;overflow:hidden;margin-top:6px}
+.bar span{display:block;height:100%;background:var(--ok)}
+.btn{background:var(--main);color:#fff;border:0;padding:10px 20px;border-radius:6px;cursor:pointer;font-size:1rem;transition:.3s}
+.btn:hover{background:var(--dark)}
+label{display:block;margin-top:12px;font-weight:bold}
+input,textarea{width:100%;padding:10px;margin-top:4px;border:1px solid #bcc7d8;border-radius:6px;font-family:inherit;font-size:1rem}
+input:focus,textarea:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px rgba(31,90,150,.2)}
+.msg{display:none;padding:12px;border-radius:6px;margin-top:14px}
+.msg.ok{background:#e1f5ea;color:var(--ok);border:1px solid var(--ok)}
+.msg.err{background:#fbe9e7;color:var(--err);border:1px solid var(--err)}
+footer{text-align:center;padding:18px;color:#555}
+</style>
+</head>
+<body>
+<header>
+  <strong>Student Portal</strong>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+</header>
 
+<div class="hero" id="home">
+  <h1>Welcome, Harpreet</h1>
+  <p>View your courses, attendance and submit feedback from one place.</p>
+  <button class="btn" style="background:var(--accent);color:#222" onclick="location.hash='#courses'">View My Courses</button>
+</div>
+
+<main>
+  <section id="courses">
+    <h2>My Courses</h2>
+    <div class="cards">
+      <div class="card"><h3>IWT</h3><p>Attendance: 92%</p><div class="bar"><span style="width:92%"></span></div></div>
+      <div class="card"><h3>Programming in C</h3><p>Attendance: 88%</p><div class="bar"><span style="width:88%"></span></div></div>
+      <div class="card"><h3>Mathematics</h3><p>Attendance: 95%</p><div class="bar"><span style="width:95%"></span></div></div>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <h2>Feedback</h2>
+    <form id="fb">
+      <label for="n">Name</label>
+      <input id="n" type="text" placeholder="Your name">
+      <label for="m">Message</label>
+      <textarea id="m" rows="3" placeholder="Write your feedback"></textarea>
+      <p><button class="btn" type="submit">Submit Feedback</button></p>
+    </form>
+    <div id="ok" class="msg ok">Thank you! Your feedback has been submitted.</div>
+    <div id="er" class="msg err">Please fill in all the fields.</div>
+  </section>
+</main>
+
+<footer>&copy; 2026 Harpreet Kaur | Student Portal</footer>
+
+<script>
+document.getElementById("fb").addEventListener("submit",function(e){
+  e.preventDefault();
+  var ok=document.getElementById("ok"),er=document.getElementById("er");
+  var valid=document.getElementById("n").value.trim()!==""&&document.getElementById("m").value.trim()!=="";
+  ok.style.display=valid?"block":"none";
+  er.style.display=valid?"none":"block";
+  if(valid){this.reset();}
+});
+</script>
+</body>
+</html>
