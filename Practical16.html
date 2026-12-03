@@ -1,1 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo Classes and Elements</title>
 
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        p {
+            font-size: 18px;
+            color: black;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        p::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        p::after {
+            content: " ★";
+            color: orange;
+        }
+
+        h2::before {
+            content: "Welcome: ";
+            color: red;
+        }
+
+        h2::after {
+            content: "!";
+            color: red;
+        }
+
+        input:focus {
+            border: 2px solid blue;
+            outline: none;
+        }
+
+        li:first-child {
+            color: red;
+        }
+
+        li:last-child {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Pseudo Classes and Elements</h1>
+
+    <h2>Student Information</h2>
+
+    <p>Welcome to our college webpage.</p>
+
+    <h3>Our Courses</h3>
+
+    <ul>
+        <li>Computer Science</li>
+        <li>Information Technology</li>
+        <li>Mechanical Engineering</li>
+    </ul>
+
+    <h3>Visit Our Website</h3>
+
+    <a href="https://www.google.com">Click Here</a>
+
+    <br><br>
+
+    <input type="text" placeholder="Enter your name">
+
+    <br><br>
+
+    <button>Submit</button>
+
+</body>
+</html>
