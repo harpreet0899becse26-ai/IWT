@@ -1,1 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Webpage</title>
 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+        }
+
+        .container {
+            display: flex;
+            width: 90%;
+            margin: 20px auto;
+            gap: 20px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            width: 50%;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .box {
+                width: 100%;
+            }
+
+            nav a {
+                margin: 0 10px;
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                font-size: 14px;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            nav a {
+                font-size: 14px;
+            }
+
+            .box {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Responsive College Website</h1>
+        <p>Welcome to Our College</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>About Us</h2>
+            <p>Our college provides quality education and excellent learning facilities for students.</p>
+        </div>
+
+        <div class="box">
+            <h2>Our Courses</h2>
+            <p>We offer various courses in Computer Science, Engineering and Technology.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
