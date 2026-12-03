@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+<style>
+:root{--dark:#0f2a4a;--main:#1f5a96;--accent:#f5a623;--light:#eef3fa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;line-height:1.6;color:#222;background:linear-gradient(135deg,#dbe7f5,#f7f9fc);min-height:100vh}
+
+header{background:linear-gradient(135deg,var(--dark),var(--main));color:#fff;text-align:center;padding:35px 20px}
+header h1{margin:0 0 6px;font-size:2rem}
+header p{margin:0;color:#dbe7f5}
+
+form{max-width:680px;margin:30px auto;background:#fff;padding:28px 32px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+fieldset{border:1px solid #dde4ef;border-radius:8px;margin:0 0 20px;padding:14px 18px}
+legend{padding:0 10px;font-weight:bold;color:var(--main)}
+
+label{display:block;margin-top:12px;font-weight:600;color:var(--dark)}
+input[type=text],input[type=password],input[type=email],select,textarea{
+  width:100%;padding:10px 12px;margin-top:5px;border:1px solid #bcc7d8;border-radius:6px;font-size:1rem;font-family:inherit;transition:.3s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px rgba(31,90,150,.2)}
+textarea{resize:vertical}
+
+.options{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:6px}
+.options label{display:flex;align-items:center;gap:6px;margin:0;font-weight:normal;cursor:pointer}
+input[type=radio],input[type=checkbox]{width:17px;height:17px;accent-color:var(--main)}
+
+.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+button{padding:11px 24px;border:0;border-radius:6px;font-size:1rem;font-weight:bold;color:#fff;cursor:pointer;transition:.3s}
+button[type=submit]{background:var(--main)}
+button[type=submit]:hover{background:var(--dark)}
+button[type=reset]{background:#6c757d}
+button[type=reset]:hover{background:#495057}
+button[type=button]{background:var(--accent);color:#222}
+button[type=button]:hover{background:#d98e0b}
+
+footer{text-align:center;padding:20px;color:#555}
+</style>
+</head>
+<body>
+<header>
+  <h1>Student Registration Portal</h1>
+  <p>Fill in the details below to register for the new session</p>
+</header>
+
+<form action="#" method="post">
+  <fieldset>
+    <legend>Personal Details</legend>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com">
+
+    <label for="pass">Password</label>
+    <input type="password" id="pass" name="pass" placeholder="Enter password">
+
+    <label>Gender</label>
+    <div class="options">
+      <label for="male"><input type="radio" id="male" name="gender" value="Male"> Male</label>
+      <label for="female"><input type="radio" id="female" name="gender" value="Female"> Female</label>
+      <label for="other"><input type="radio" id="other" name="gender" value="Other"> Other</label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Academic Details</legend>
+
+    <label for="course">Course</label>
+    <select id="course" name="course">
+      <option value="">-- Select Course --</option>
+      <option value="cse">B.E. CSE</option>
+      <option value="ece">B.E. ECE</option>
+      <option value="me">B.E. Mechanical</option>
+    </select>
+
+    <label>Hobbies</label>
+    <div class="options">
+      <label for="h1"><input type="checkbox" id="h1" name="hobby" value="Reading"> Reading</label>
+      <label for="h2"><input type="checkbox" id="h2" name="hobby" value="Sports"> Sports</label>
+      <label for="h3"><input type="checkbox" id="h3" name="hobby" value="Music"> Music</label>
+    </div>
+
+    <label for="address">Address</label>
+    <textarea id="address" name="address" rows="4" placeholder="Enter your address"></textarea>
+  </fieldset>
+
+  <div class="buttons">
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+    <button type="button" onclick="alert('Button clicked')">Check</button>
+  </div>
+</form>
+
+<footer>&copy; 2026 Harpreet Kaur | Registration Portal</footer>
+</body>
+</html>
