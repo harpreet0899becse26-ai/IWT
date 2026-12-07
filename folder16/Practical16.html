@@ -1,0 +1,130 @@
+# Practical 16 — CSS Pseudo-Classes and Pseudo-Elements
+
+**File Name:** `Practical16.html`
+
+## Aim:
+To develop a webpage using CSS pseudo-classes and pseudo-elements, including `::before` and `::after`.
+
+## Theory:
+
+CSS pseudo-classes are used to define the special state of an HTML element. They allow us to apply styles when a user interacts with an element or when an element has a particular position.
+
+Examples of pseudo-classes:
+- `:hover` – Applies styling when the mouse pointer moves over an element.
+- `:focus` – Applies styling when an input field is selected.
+- `:first-child` – Selects the first child element of its parent.
+
+CSS pseudo-elements are used to style specific parts of an element or insert content before or after an element.
+
+Examples:
+- `::before` – Inserts content before an element's content.
+- `::after` – Inserts content after an element's content.
+
+## Program:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo-Classes and Pseudo-Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .heading {
+            text-align: center;
+            color: green;
+        }
+
+        .heading::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        .heading::after {
+            content: " ★";
+            color: orange;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+            border: 2px solid blue;
+            outline: none;
+        }
+
+        li:first-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        .note::before {
+            content: "Note: ";
+            font-weight: bold;
+            color: darkred;
+        }
+
+        .note::after {
+            content: "!";
+            color: darkred;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo-Classes and Pseudo-Elements</h1>
+
+    <h2 class="heading">Welcome to CSS</h2>
+
+    <h3>Hover Example</h3>
+    <p>Move the mouse pointer over this link:</p>
+    <a href="https://www.google.com">Visit Google</a>
+
+    <h3>Focus Example</h3>
+    <p>Click inside the input field:</p>
+    <input type="text" placeholder="Enter your name">
+
+    <h3>First Child Example</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <p class="note">This webpage demonstrates CSS pseudo-elements</p>
+
+</body>
+</html>
+```
+
+## Output:
+
+The webpage displays:
+1. A centered heading with star symbols added using `::before` and `::after`.
+2. A Google link that changes colour when the mouse pointer moves over it.
+3. An input field that changes its background and border when selected.
+4. A list in which the first item appears red and bold.
+5. A note with additional text inserted before and after it.
+
+## Result:
+
+Thus, a webpage using CSS pseudo-classes (`:hover`, `:focus`, `:first-child`) and pseudo-elements (`::before`, `::after`) was successfully developed.
