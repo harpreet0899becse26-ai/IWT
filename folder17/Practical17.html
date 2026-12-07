@@ -1,0 +1,134 @@
+# Practical 17 — CSS Transforms, Transitions and Animations
+
+**File Name:** `Practical17.html`
+
+## Aim:
+To develop a webpage using CSS transforms, transitions, and keyframe animations to apply visual effects to images, buttons, cards, and other interface elements.
+
+## Theory:
+
+CSS transforms are used to rotate, scale, move, or skew HTML elements.
+
+CSS transitions allow property values to change smoothly over a specified duration when an element's state changes.
+
+CSS animations use `@keyframes` to create animations that run automatically.
+
+Examples:
+- `transform: rotate()` – Rotates an element.
+- `transform: scale()` – Changes the size of an element.
+- `transition` – Creates smooth changes between styles.
+- `@keyframes` – Defines animation steps.
+- `animation` – Applies an animation to an element.
+
+## Program:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transforms, Transitions and Animations</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            text-align: center;
+            margin: 30px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background-color: white;
+            width: 200px;
+            padding: 20px;
+            border: 2px solid black;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1) rotate(3deg);
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            margin: 40px auto;
+            animation: moveBox 3s infinite alternate;
+        }
+
+        @keyframes moveBox {
+            from {
+                transform: translateX(-100px);
+            }
+
+            to {
+                transform: translateX(100px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transforms, Transitions and Animations</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Transform</h2>
+            <p>Move the mouse over this card to see the transform effect.</p>
+        </div>
+
+        <div class="card">
+            <h2>Transition</h2>
+            <p>Move the mouse over the button to see the transition effect.</p>
+            <button>Click Me</button>
+        </div>
+
+    </div>
+
+    <h2>CSS Animation</h2>
+
+    <div class="box"></div>
+
+</body>
+</html>
+```
+
+## Output:
+
+The webpage displays:
+1. Two cards in the centre of the page.
+2. The first card enlarges and rotates when the mouse pointer moves over it.
+3. The button changes its background colour and size smoothly when hovered over.
+4. An orange box continuously moves horizontally using CSS keyframe animation.
+
+## Result:
+
+Thus, a webpage demonstrating CSS transforms, transitions, and keyframe animations was successfully developed.
