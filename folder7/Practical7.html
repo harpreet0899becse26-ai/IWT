@@ -1,0 +1,99 @@
+### Aim:
+Enhance the student registration form with HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+### Theory:
+HTML5 provides built-in form validation attributes that help ensure users enter valid information.
+
+1. **required:** Makes a field compulsory.
+2. **pattern:** Specifies a regular expression that the input must match.
+3. **min and max:** Set the minimum and maximum values.
+4. **minlength and maxlength:** Set the minimum and maximum number of characters.
+5. **type="email":** Checks whether the entered email follows a valid email format.
+6. **type="number":** Accepts numerical input.
+
+### Program:
+
+**File Name: Practical7.html**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form Validation</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname"
+        required minlength="3" maxlength="30">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password"
+        required minlength="8" maxlength="15">
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+        pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" name="age" min="17" max="30" required>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Course:</label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="BCA">BCA</option>
+            <option value="BTech">B.Tech</option>
+            <option value="BSc">B.Sc</option>
+            <option value="MCA">MCA</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label>
+        <br>
+        <textarea name="address" rows="4" cols="30"
+        required minlength="10" maxlength="100"></textarea>
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
+```
+
+### Output:
+The webpage displays a student registration form with:
+- Full Name field with character limits.
+- Email field with email validation.
+- Password field with minimum and maximum length.
+- Phone Number field accepting exactly 10 digits.
+- Age field accepting values between 17 and 30.
+- Gender radio buttons.
+- Course dropdown list.
+- Address field with character limits.
+- Submit and Reset buttons.
+
+If the user enters invalid or missing information, the browser displays its built-in validation message when Submit is clicked.
+
+### Result:
+Successfully enhanced the student registration form using HTML5 validation attributes such as required, pattern, min, max, minlength, maxlength, and email.
