@@ -1,100 +1,90 @@
+### Aim:
+Create an HTML5 registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+### Theory:
+HTML5 forms are used to collect information from users.
+
+1. **`<form>`:** Defines an HTML form.
+2. **`<input type="text">`:** Accepts text input.
+3. **`<input type="password">`:** Accepts password input.
+4. **Radio Buttons:** Allow users to select one option.
+5. **Checkboxes:** Allow users to select multiple options.
+6. **`<select>`:** Creates a dropdown list.
+7. **`<textarea>`:** Allows users to enter longer text.
+8. **`<button>`:** Creates a clickable button.
+
+### Program:
+
+**File Name: Practical6.html**
+
+```html
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Student Registration Form</title>
-<style>
-:root{--dark:#0f2a4a;--main:#1f5a96;--accent:#f5a623;--light:#eef3fa}
-*{box-sizing:border-box}
-body{margin:0;font-family:"Segoe UI",Arial,sans-serif;line-height:1.6;color:#222;background:linear-gradient(135deg,#dbe7f5,#f7f9fc);min-height:100vh}
-
-header{background:linear-gradient(135deg,var(--dark),var(--main));color:#fff;text-align:center;padding:35px 20px}
-header h1{margin:0 0 6px;font-size:2rem}
-header p{margin:0;color:#dbe7f5}
-
-form{max-width:680px;margin:30px auto;background:#fff;padding:28px 32px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
-fieldset{border:1px solid #dde4ef;border-radius:8px;margin:0 0 20px;padding:14px 18px}
-legend{padding:0 10px;font-weight:bold;color:var(--main)}
-
-label{display:block;margin-top:12px;font-weight:600;color:var(--dark)}
-input[type=text],input[type=password],input[type=email],select,textarea{
-  width:100%;padding:10px 12px;margin-top:5px;border:1px solid #bcc7d8;border-radius:6px;font-size:1rem;font-family:inherit;transition:.3s}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px rgba(31,90,150,.2)}
-textarea{resize:vertical}
-
-.options{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:6px}
-.options label{display:flex;align-items:center;gap:6px;margin:0;font-weight:normal;cursor:pointer}
-input[type=radio],input[type=checkbox]{width:17px;height:17px;accent-color:var(--main)}
-
-.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
-button{padding:11px 24px;border:0;border-radius:6px;font-size:1rem;font-weight:bold;color:#fff;cursor:pointer;transition:.3s}
-button[type=submit]{background:var(--main)}
-button[type=submit]:hover{background:var(--dark)}
-button[type=reset]{background:#6c757d}
-button[type=reset]:hover{background:#495057}
-button[type=button]{background:var(--accent);color:#222}
-button[type=button]:hover{background:#d98e0b}
-
-footer{text-align:center;padding:20px;color:#555}
-</style>
+    <title>Student Registration Form</title>
 </head>
 <body>
-<header>
-  <h1>Student Registration Portal</h1>
-  <p>Fill in the details below to register for the new session</p>
-</header>
 
-<form action="#" method="post">
-  <fieldset>
-    <legend>Personal Details</legend>
+    <h1>Student Registration Form</h1>
 
-    <label for="name">Full Name</label>
-    <input type="text" id="name" name="name" placeholder="Enter your name">
+    <form>
 
-    <label for="email">Email</label>
-    <input type="email" id="email" name="email" placeholder="you@example.com">
+        <label>Full Name:</label>
+        <input type="text" name="fullname">
+        <br><br>
 
-    <label for="pass">Password</label>
-    <input type="password" id="pass" name="pass" placeholder="Enter password">
+        <label>Email:</label>
+        <input type="email" name="email">
+        <br><br>
 
-    <label>Gender</label>
-    <div class="options">
-      <label for="male"><input type="radio" id="male" name="gender" value="Male"> Male</label>
-      <label for="female"><input type="radio" id="female" name="gender" value="Female"> Female</label>
-      <label for="other"><input type="radio" id="other" name="gender" value="Other"> Other</label>
-    </div>
-  </fieldset>
+        <label>Password:</label>
+        <input type="password" name="password">
+        <br><br>
 
-  <fieldset>
-    <legend>Academic Details</legend>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
 
-    <label for="course">Course</label>
-    <select id="course" name="course">
-      <option value="">-- Select Course --</option>
-      <option value="cse">B.E. CSE</option>
-      <option value="ece">B.E. ECE</option>
-      <option value="me">B.E. Mechanical</option>
-    </select>
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="Reading"> Reading
+        <input type="checkbox" name="hobby" value="Music"> Music
+        <input type="checkbox" name="hobby" value="Sports"> Sports
+        <br><br>
 
-    <label>Hobbies</label>
-    <div class="options">
-      <label for="h1"><input type="checkbox" id="h1" name="hobby" value="Reading"> Reading</label>
-      <label for="h2"><input type="checkbox" id="h2" name="hobby" value="Sports"> Sports</label>
-      <label for="h3"><input type="checkbox" id="h3" name="hobby" value="Music"> Music</label>
-    </div>
+        <label>Course:</label>
+        <select name="course">
+            <option value="BCA">BCA</option>
+            <option value="BTech">B.Tech</option>
+            <option value="BSc">B.Sc</option>
+            <option value="MCA">MCA</option>
+        </select>
+        <br><br>
 
-    <label for="address">Address</label>
-    <textarea id="address" name="address" rows="4" placeholder="Enter your address"></textarea>
-  </fieldset>
+        <label>Address:</label>
+        <br>
+        <textarea name="address" rows="4" cols="30"></textarea>
+        <br><br>
 
-  <div class="buttons">
-    <button type="submit">Register</button>
-    <button type="reset">Reset</button>
-    <button type="button" onclick="alert('Button clicked')">Check</button>
-  </div>
-</form>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
 
-<footer>&copy; 2026 Harpreet Kaur | Registration Portal</footer>
+    </form>
+
 </body>
 </html>
+```
+
+### Output:
+The webpage displays a student registration form containing:
+- Full Name and Email fields.
+- Password field.
+- Gender radio buttons.
+- Hobbies checkboxes.
+- Course dropdown list.
+- Address text area.
+- Submit and Reset buttons.
+
+### Result:
+Successfully created an HTML5 student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
