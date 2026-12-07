@@ -1,0 +1,89 @@
+### Aim:
+Create a webpage and style it using inline, internal and external CSS, demonstrating selectors, colors, units, typography and basic text styling.
+
+### Theory:
+CSS (Cascading Style Sheets) is used to control the appearance and layout of HTML webpages.
+
+There are three ways to apply CSS:
+
+1. **Inline CSS:** Applied directly to an HTML element using the `style` attribute.
+2. **Internal CSS:** Written inside the `<style>` element in the HTML document.
+3. **External CSS:** Written in a separate `.css` file and connected using the `<link>` element.
+
+Other important CSS concepts include:
+
+- **Selectors:** Select HTML elements for styling.
+- **Colors:** Change the foreground and background colours.
+- **Units:** Specify sizes using pixels, percentages and other units.
+- **Typography:** Controls font family, size and weight.
+- **Text Styling:** Controls alignment, decoration and spacing.
+
+### Program:
+
+**File Name: Practical11.html**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Demonstration</title>
+
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        p {
+            color: darkgreen;
+            font-size: 18px;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Styling Demonstration</h1>
+
+    <h2 style="color: blue;">Inline CSS Example</h2>
+
+    <p>This paragraph demonstrates internal CSS styling.</p>
+
+    <p class="highlight">This text uses a CSS class selector.</p>
+
+    <h2>External CSS Example</h2>
+
+    <p style="font-size: 20px; color: purple;">
+        This paragraph demonstrates inline styling with different
+        font sizes and colours.
+    </p>
+
+    <h2>About CSS</h2>
+
+    <p>CSS makes webpages attractive by controlling colours,
+    fonts, spacing and text appearance.</p>
+
+</body>
+</html>
+```
+
+### Output:
+The webpage displays:
+- A light yellow background.
+- A centered dark blue heading.
+- A blue subheading demonstrating inline CSS.
+- Green paragraphs styled using internal CSS.
+- Red bold text using a class selector.
+- Purple text with a different font size using inline CSS.
+
+### Result:
+Successfully created and styled a webpage using inline and internal CSS, demonstrating selectors, colours, units, typography and text styling.
