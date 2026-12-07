@@ -1,0 +1,165 @@
+### Aim:
+Create a responsive news portal webpage for phones, tablets and desktops using viewport units, relative units, breakpoints and media queries.
+
+### Theory:
+Responsive Web Design is an approach used to make webpages adjust automatically to different screen sizes and devices.
+
+Important CSS concepts include:
+
+1. **Viewport Units:** `vw` and `vh` define dimensions relative to the browser window.
+2. **Relative Units:** `em`, `rem` and `%` help create flexible layouts.
+3. **Media Queries:** Apply different CSS rules depending on screen size.
+4. **Breakpoints:** Specific screen widths where the webpage layout changes.
+5. **Flexible Layout:** Allows webpage content to adjust according to available screen space.
+
+### Program:
+
+**File Name: Practical15.html**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 2%;
+        }
+
+        .news {
+            background-color: white;
+            padding: 20px;
+            width: 45%;
+            box-sizing: border-box;
+        }
+
+        .news h2 {
+            color: darkblue;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media screen and (max-width: 768px) {
+            .news {
+                width: 100%;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            header h1 {
+                font-size: 6vw;
+            }
+
+            .container {
+                padding: 10px;
+            }
+
+            .news {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Your Source for Latest News</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#national">National</a>
+        <a href="#sports">Sports</a>
+        <a href="#technology">Technology</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="news" id="national">
+            <h2>National News</h2>
+            <p>Read the latest updates and important developments
+            from across the country.</p>
+        </section>
+
+        <section class="news" id="sports">
+            <h2>Sports News</h2>
+            <p>Get updates about cricket, football and other
+            sporting events.</p>
+        </section>
+
+        <section class="news" id="technology">
+            <h2>Technology News</h2>
+            <p>Explore the latest developments in science,
+            technology and innovation.</p>
+        </section>
+
+        <section class="news" id="home">
+            <h2>Education News</h2>
+            <p>Stay informed about education, examinations
+            and academic updates.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created by: Harpreet Kaur</p>
+        <p>&copy; 2026 Daily News Portal</p>
+    </footer>
+
+</body>
+</html>
+```
+
+### Output:
+The webpage displays:
+- A dark blue header with the Daily News Portal title.
+- A navigation menu with four links.
+- Four news sections arranged in two columns on wider screens.
+- News sections arranged vertically on smaller screens.
+- A responsive navigation menu on mobile screens.
+- A footer containing the creator's name.
+
+### Result:
+Successfully created a responsive news portal using viewport units, relative units, CSS breakpoints and media queries for different screen sizes.
