@@ -1,0 +1,142 @@
+# Practical 22 — Website Deployment Using GitHub Pages
+
+**File Name:** `Practical22.html`
+
+## Aim:
+To deploy a tested and optimized static website using GitHub Pages by creating a repository, uploading website files, and configuring deployment settings.
+
+## Theory:
+
+GitHub Pages is a free hosting service provided by GitHub. It allows users to publish static websites directly from a GitHub repository.
+
+Important concepts:
+
+- **GitHub Repository:** A storage location for website files and project code.
+- **HTML:** Defines the structure of a webpage.
+- **CSS:** Controls the appearance and layout of a webpage.
+- **GitHub Pages:** Hosts static websites online.
+- **Deployment:** The process of publishing a website so that others can access it through a web link.
+
+## Program:
+
+Create a file named `Practical22.html` and write the following code:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My College Website</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My College Website</h1>
+        <p>Welcome to Our College</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>Welcome to our college website.</p>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Our college provides quality education and learning opportunities.</p>
+    </section>
+
+    <section id="courses">
+        <h2>Our Courses</h2>
+        <ul>
+            <li>BCA</li>
+            <li>B.Tech</li>
+            <li>MCA</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@college.com</p>
+    </section>
+
+    <footer>
+        <p>Created by Harpreet Kaur</p>
+    </footer>
+
+</body>
+</html>
+```
+
+## Deployment Procedure:
+
+1. Open the official GitHub website and sign in to your account.
+2. Click **New Repository** to create a repository.
+3. Enter a repository name, such as `college-website`.
+4. Select **Public** and click **Create Repository**.
+5. Click **Add file → Upload files**.
+6. Upload `Practical22.html`.
+7. Rename the uploaded file to `index.html` so GitHub Pages can use it as the homepage.
+8. Click **Commit changes**.
+9. Open the repository's **Settings**.
+10. Select **Pages** from the sidebar.
+11. Under **Build and deployment**, select **Deploy from a branch**.
+12. Select the `main` branch and `/ (root)` folder.
+13. Click **Save** and wait for deployment.
+14. Open the published website link displayed in the Pages settings.
+
+## Output:
+
+The college website is published online using GitHub Pages. It displays the home, about, courses, and contact sections and can be accessed through its published website link.
+
+## Result:
+
+Thus, a static college website was successfully prepared and deployed using GitHub Pages.
