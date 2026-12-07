@@ -1,0 +1,111 @@
+### Aim:
+Design a product/service card layout using CSS properties such as margins, padding, borders, backgrounds, width, height and box-sizing.
+
+### Theory:
+The CSS Box Model describes how elements are displayed and how their dimensions are calculated.
+
+It consists of four main parts:
+
+1. **Content:** The actual text, image or other content inside an element.
+2. **Padding:** Space between the content and the border.
+3. **Border:** A line surrounding the padding and content.
+4. **Margin:** Space outside the border that separates elements.
+
+Other important CSS properties include:
+
+- **Width and Height:** Define the dimensions of an element.
+- **Background:** Sets the background colour.
+- **Box-sizing:** Controls how the total width and height of an element are calculated.
+- **Border-radius:** Creates rounded corners.
+
+### Program:
+
+**File Name: Practical13.html**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Card Layout</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            width: 300px;
+            margin: 30px auto;
+        }
+
+        .card {
+            width: 300px;
+            height: 250px;
+            box-sizing: border-box;
+            background-color: white;
+            border: 2px solid black;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            color: darkblue;
+        }
+
+        .card p {
+            font-size: 16px;
+        }
+
+        .card button {
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Product 1</h2>
+            <p>High-quality product with useful features.</p>
+            <p>Price: Rs. 500</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Product 2</h2>
+            <p>A reliable product for everyday use.</p>
+            <p>Price: Rs. 750</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
+
+### Output:
+The webpage displays:
+- A centered heading titled "Our Products".
+- Two product cards arranged vertically.
+- White card backgrounds with black borders.
+- Padding inside each card.
+- Rounded corners.
+- Product names, descriptions and prices.
+- Blue Buy Now buttons with white text.
+- A light gray webpage background.
+
+### Result:
+Successfully designed a product card layout using CSS Box Model properties such as margin, padding, border, background, width, height and box-sizing.
