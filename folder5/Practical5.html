@@ -1,0 +1,67 @@
+### Aim:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+### Theory:
+HTML5 provides multimedia elements that allow us to add different types of media to a webpage.
+
+1. **`<img>`:** Used to display images on a webpage. The `src` attribute specifies the image location, and the `alt` attribute provides alternative text.
+2. **`<audio>`:** Used to embed audio files. The `controls` attribute displays audio controls such as play and pause.
+3. **`<video>`:** Used to embed video files. The `controls` attribute allows users to play, pause, and adjust the video.
+4. **`<source>`:** Specifies the media file and its format.
+
+### Program:
+
+**File Name: Practical5.html**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event</title>
+</head>
+<body>
+
+    <h1>Annual College Fest 2026</h1>
+
+    <h2>Welcome to Our College Fest</h2>
+    <p>Join us for an exciting celebration of talent, creativity and entertainment.</p>
+
+    <h2>Event Image</h2>
+    <img src="event.jpg" alt="College Event Image" width="400" height="250">
+
+    <h2>Event Details</h2>
+    <p><b>Date:</b> 20 December 2026</p>
+    <p><b>Venue:</b> College Auditorium</p>
+    <p><b>Time:</b> 10:00 AM onwards</p>
+
+    <h2>Event Audio</h2>
+    <audio controls>
+        <source src="event-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <h2>Event Video</h2>
+    <video width="400" height="250" controls>
+        <source src="event-video.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+
+    <h2>Organized By</h2>
+    <p>Department of Computer Science</p>
+    <p>Created by: Harpreet Kaur</p>
+
+</body>
+</html>
+```
+
+### Output:
+The webpage displays:
+- The heading **Annual College Fest 2026**.
+- A welcome message and event details.
+- An event image.
+- An audio player with playback controls.
+- A video player with playback controls.
+- The department name and creator's name.
+
+### Result:
+Successfully created a college event webpage using HTML5 multimedia elements such as `<img>`, `<audio>`, `<video>`, and `<source>`.
