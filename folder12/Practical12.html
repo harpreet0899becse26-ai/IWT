@@ -1,0 +1,100 @@
+### Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, combined selectors, specificity and inheritance.
+
+### Theory:
+CSS selectors are used to select HTML elements and apply styles to them.
+
+1. **Element Selector:** Selects elements using their HTML tag name.
+2. **Class Selector:** Selects elements using a class name, beginning with a dot (`.`).
+3. **ID Selector:** Selects an element using its unique ID, beginning with `#`.
+4. **Attribute Selector:** Selects elements based on their attributes.
+5. **Combined Selector:** Applies styles to multiple or related elements.
+6. **Specificity:** Determines which CSS rule takes priority when multiple rules apply to the same element.
+7. **Inheritance:** Allows some CSS properties to pass from parent elements to their children.
+
+### Program:
+
+**File Name: Practical12.html**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: darkblue;
+        }
+
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+
+        .student {
+            color: green;
+            font-size: 20px;
+        }
+
+        #profile {
+            background-color: lightyellow;
+            padding: 15px;
+        }
+
+        input[type="email"] {
+            border: 2px solid blue;
+        }
+
+        h2, p {
+            font-family: Arial, sans-serif;
+        }
+
+        .student {
+            color: green;
+        }
+
+        #special {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div id="profile">
+
+        <h2>Personal Information</h2>
+
+        <p class="student">Name: Harpreet Kaur</p>
+
+        <p class="student">Department: Computer Science</p>
+
+        <p id="special" class="student">
+            Course: Bachelor of Technology
+        </p>
+
+        <h2>Contact Information</h2>
+
+        <p>Email:</p>
+        <input type="email" placeholder="Enter your email">
+
+    </div>
+
+</body>
+</html>
+```
+
+### Output:
+The webpage displays:
+- A centered navy blue heading.
+- A light yellow profile section.
+- Green student information using a class selector.
+- A red course name because the ID selector has higher specificity than the class selector.
+- An email input field with a blue border.
+- Inherited font and text properties from the body element.
+
+### Result:
+Successfully created a student profile webpage demonstrating element, class, ID, attribute and combined CSS selectors, along with specificity and inheritance.
