@@ -1,0 +1,123 @@
+### Aim:
+Develop a responsive food menu/product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+### Theory:
+CSS Flexbox is a layout model used to arrange elements in rows or columns. It makes webpage layouts flexible and responsive.
+
+Important Flexbox properties include:
+
+1. **display: flex:** Enables Flexbox layout.
+2. **flex-direction:** Specifies the direction of items (row or column).
+3. **justify-content:** Controls horizontal alignment and spacing.
+4. **align-items:** Controls alignment along the cross axis.
+5. **flex-wrap:** Allows items to move to the next line.
+6. **gap:** Adds space between items.
+7. **flex:** Controls how items grow or shrink.
+
+### Program:
+
+**File Name: Practical14.html**
+
+```html id="x7j3n2"
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightyellow;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .food-item {
+            background-color: white;
+            border: 2px solid brown;
+            width: 200px;
+            padding: 15px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .food-item h2 {
+            color: darkgreen;
+        }
+
+        .food-item p {
+            font-size: 16px;
+        }
+
+        .food-item button {
+            background-color: darkred;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Our Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="food-item">
+            <h2>Pizza</h2>
+            <p>Delicious cheese pizza.</p>
+            <p>Price: Rs. 250</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-item">
+            <h2>Burger</h2>
+            <p>Fresh and tasty burger.</p>
+            <p>Price: Rs. 120</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-item">
+            <h2>Pasta</h2>
+            <p>Creamy white sauce pasta.</p>
+            <p>Price: Rs. 180</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-item">
+            <h2>Sandwich</h2>
+            <p>Fresh vegetable sandwich.</p>
+            <p>Price: Rs. 100</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
+
+### Output:
+The webpage displays:
+- A centered heading titled "Our Food Menu".
+- Four food items: Pizza, Burger, Pasta and Sandwich.
+- Each item appears inside a separate card.
+- Food cards are arranged horizontally when sufficient space is available.
+- Cards automatically wrap onto the next line when the screen becomes narrower.
+- Each card contains a description, price and Order Now button.
+
+### Result:
+Successfully developed a responsive food menu using CSS Flexbox properties such as display, flex-direction, justify-content, align-items, flex-wrap and gap.
