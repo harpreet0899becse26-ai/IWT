@@ -1,15 +1,40 @@
+# Practical 23 — Website Maintenance and Validation
+
+**File Name:** `Practical23.html`
+
+## Aim:
+To maintain a deployed website by updating its content, checking and correcting broken links, validating HTML and CSS, and checking accessibility and responsiveness.
+
+## Theory:
+
+Website maintenance is the process of regularly updating and improving a website to ensure that it works correctly.
+
+Important maintenance activities include:
+
+- **Content Updating:** Adding, modifying, or removing webpage information.
+- **Broken Link Checking:** Identifying and correcting links that do not work.
+- **HTML Validation:** Checking HTML code for errors.
+- **CSS Validation:** Checking CSS code for syntax and styling errors.
+- **Accessibility Testing:** Ensuring that webpages are usable by different users.
+- **Responsive Testing:** Checking whether a webpage works on mobile, tablet, and desktop screens.
+
+Regular maintenance improves website performance, usability, and reliability.
+
+## Program:
+
+```html id="n8m4pf"
 <!DOCTYPE html>
 <html>
 <head>
     <title>College Website Maintenance</title>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <style>
         body {
-            font-family: Arial;
+            font-family: Arial, sans-serif;
             margin: 0;
-            background-color: lightyellow;
+            background-color: lightgray;
         }
 
         header {
@@ -21,8 +46,8 @@
 
         nav {
             background-color: black;
-            text-align: center;
             padding: 15px;
+            text-align: center;
         }
 
         nav a {
@@ -31,29 +56,15 @@
             margin: 15px;
         }
 
-        .container {
-            padding: 20px;
-            text-align: center;
-        }
-
-        .box {
-            background-color: lightblue;
-            padding: 20px;
+        section {
+            background-color: white;
             margin: 20px;
-            border: 2px solid blue;
-            border-radius: 10px;
+            padding: 20px;
         }
 
-        button {
-            background-color: green;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: darkgreen;
+        img {
+            max-width: 100%;
+            height: auto;
         }
 
         footer {
@@ -63,23 +74,20 @@
             padding: 15px;
         }
 
-        @media (max-width: 600px) {
+        @media screen and (max-width: 600px) {
             nav a {
                 display: block;
-                margin: 10px;
-            }
-
-            .box {
                 margin: 10px;
             }
         }
     </style>
 </head>
+
 <body>
 
     <header>
-        <h1>ABC College</h1>
-        <p>Welcome to Our Updated College Website</p>
+        <h1>ABC College Website</h1>
+        <p>Updated College Information</p>
     </header>
 
     <nav>
@@ -89,31 +97,63 @@
         <a href="#contact">Contact</a>
     </nav>
 
-    <div class="container" id="home">
+    <section id="home">
+        <h2>Home</h2>
+        <p>Welcome to ABC College. Explore our latest updates and information.</p>
+    </section>
 
-        <div class="box" id="about">
-            <h2>About Us</h2>
-            <p>ABC College provides quality education and modern learning facilities.</p>
-        </div>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>ABC College provides quality education and practical learning opportunities.</p>
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585" alt="College building">
+    </section>
 
-        <div class="box" id="courses">
-            <h2>Our Courses</h2>
-            <p>We offer Computer Science, Engineering and Technology courses.</p>
-        </div>
+    <section id="courses">
+        <h2>Our Courses</h2>
+        <ul>
+            <li>BCA</li>
+            <li>B.Tech</li>
+            <li>MCA</li>
+        </ul>
+    </section>
 
-        <div class="box" id="contact">
-            <h2>Contact Us</h2>
-            <p>Email: abccollege@gmail.com</p>
-            <a href="https://www.google.com">Visit Google</a>
-            <br><br>
-            <button onclick="alert('Website is working properly!')">Check Website</button>
-        </div>
-
-    </div>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@college.com</p>
+        <a href="https://www.google.com">Visit Google</a>
+    </section>
 
     <footer>
-        <p>© 2026 ABC College. All Rights Reserved.</p>
+        <p>Website maintained by Harpreet Kaur</p>
     </footer>
 
 </body>
 </html>
+```
+
+## Output:
+
+The webpage displays:
+1. A college website heading and navigation menu.
+2. Home and About sections with updated information.
+3. A college image with alternative text.
+4. A list of available courses.
+5. Contact information and a working external hyperlink.
+6. A responsive layout that adjusts to smaller screens.
+
+## Maintenance Procedure:
+
+1. Open the website in a browser.
+2. Check all navigation links and external hyperlinks.
+3. Update the webpage content when required.
+4. Inspect HTML and CSS using Browser Developer Tools.
+5. Validate HTML using the W3C Markup Validation Service.
+6. Validate CSS using the W3C CSS Validation Service.
+7. Check accessibility features such as image alt text and meaningful links.
+8. Test the webpage on desktop, tablet, and mobile screen sizes.
+9. Upload the corrected files to the GitHub repository.
+10. Verify the updated deployed website.
+
+## Result:
+
+Thus, a college website was developed and the process of website maintenance, content updating, link checking, validation, accessibility testing, and responsive testing was performed.
