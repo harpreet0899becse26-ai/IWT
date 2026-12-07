@@ -1,0 +1,126 @@
+### Aim:
+To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+### Theory:
+HTML provides different elements to organize and display information.
+
+- `<ol>` – Creates an ordered list.
+- `<ul>` – Creates an unordered list.
+- `<li>` – Defines a list item.
+- Nested Lists – Lists placed inside another list.
+- `<table>` – Creates a table.
+- `<tr>` – Defines a table row.
+- `<th>` – Defines a table heading.
+- `<td>` – Defines a table cell.
+- `<a>` – Creates hyperlinks.
+
+### Program:
+
+Save the following code as `Practical4.html`.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Information</title>
+</head>
+<body>
+
+    <h1>College Course Information</h1>
+
+    <nav>
+        <a href="#courses">Courses</a> |
+        <a href="#subjects">Subjects</a> |
+        <a href="#details">Course Details</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <h2 id="courses">Available Courses</h2>
+
+    <ol>
+        <li>Bachelor of Computer Science</li>
+        <li>Bachelor of Business Administration</li>
+        <li>Bachelor of Commerce</li>
+        <li>Bachelor of Arts</li>
+    </ol>
+
+    <h2 id="subjects">Subjects in Computer Science</h2>
+
+    <ul>
+        <li>Programming
+            <ul>
+                <li>C Programming</li>
+                <li>Python Programming</li>
+            </ul>
+        </li>
+        <li>Web Development
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </li>
+        <li>Database Management</li>
+    </ul>
+
+    <h2 id="details">Course Details</h2>
+
+    <table border="1">
+        <tr>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Level</th>
+        </tr>
+        <tr>
+            <td>Computer Science</td>
+            <td>3 Years</td>
+            <td>Undergraduate</td>
+        </tr>
+        <tr>
+            <td>Business Administration</td>
+            <td>3 Years</td>
+            <td>Undergraduate</td>
+        </tr>
+        <tr>
+            <td>Commerce</td>
+            <td>3 Years</td>
+            <td>Undergraduate</td>
+        </tr>
+    </table>
+
+    <h2>Useful Links</h2>
+
+    <p>
+        Visit
+        <a href="https://www.google.com">Google</a>
+        for more information.
+    </p>
+
+    <p>
+        Visit
+        <a href="https://www.wikipedia.org">Wikipedia</a>
+        to explore educational resources.
+    </p>
+
+    <h2 id="contact">Contact Information</h2>
+
+    <p>Email: college@example.com</p>
+
+    <p>Created by Harpreet Kaur</p>
+
+</body>
+</html>
+```
+
+### Output:
+The webpage displays:
+1. College Course Information heading.
+2. Navigation links.
+3. An ordered list of available courses.
+4. An unordered list with nested subject lists.
+5. A course details table.
+6. Useful hyperlinks.
+7. Contact information.
+
+### Result:
+Successfully developed a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
