@@ -1,84 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Practical 1 - Client-Server Architecture and HTTP</title>
-<style>
-body{font-family:Arial,sans-serif;max-width:900px;margin:auto;padding:20px;line-height:1.6}
-h1{color:#1a3c6e}
-table{border-collapse:collapse;width:100%;margin:10px 0}
-th,td{border:1px solid #999;padding:8px;text-align:left}
-th{background:#e8eefb}
-pre{background:#f4f4f4;padding:12px;overflow-x:auto}
-.flow{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin:20px 0}
-.box{padding:16px 24px;border:2px solid #1a3c6e;border-radius:8px;background:#e8eefb;font-weight:bold}
-button{padding:8px 16px;background:#1a3c6e;color:#fff;border:0;border-radius:4px;cursor:pointer}
-</style>
-</head>
-<body>
-<h1>Practical 1: Client-Server Architecture and HTTP Requests/Responses</h1>
+**Aim:**  
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
 
-<h2>1. Client-Server Architecture</h2>
-<p>In the client-server model, a <b>client</b> (the browser) sends a request over the network and a <b>server</b> processes it and sends back a response.</p>
-<div class="flow">
-  <div class="box">Client (Browser)</div>
-  <div>&#8594; HTTP Request &#8594;<br>&#8592; HTTP Response &#8592;</div>
-  <div class="box">Web Server</div>
-</div>
-<ul>
-  <li><b>Client:</b> requests resources (HTML, CSS, JS, images) using a URL.</li>
-  <li><b>Server:</b> listens on a port (80 for HTTP, 443 for HTTPS) and returns the resource with a status code.</li>
-  <li><b>Steps:</b> DNS lookup &#8594; TCP connection (TLS for HTTPS) &#8594; HTTP request &#8594; HTTP response &#8594; browser renders the page.</li>
-</ul>
+**Theory:**
 
-<h2>2. Structure of HTTP Request and Response</h2>
-<table>
-<tr><th>Part</th><th>Request</th><th>Response</th></tr>
-<tr><td>Start line</td><td>GET /index.html HTTP/1.1</td><td>HTTP/1.1 200 OK</td></tr>
-<tr><td>Headers</td><td>Host, User-Agent, Accept, Cookie</td><td>Content-Type, Content-Length, Server, Set-Cookie</td></tr>
-<tr><td>Body</td><td>Form data (POST/PUT)</td><td>HTML, JSON, image data</td></tr>
-</table>
+**Client-Server Architecture:**  
+Client-Server Architecture is a network model in which a client sends requests to a server, and the server processes those requests and sends responses back to the client.
 
-<h2>3. Common Status Codes</h2>
-<table>
-<tr><th>Code</th><th>Meaning</th></tr>
-<tr><td>200</td><td>OK</td></tr>
-<tr><td>301 / 302</td><td>Moved permanently / temporarily</td></tr>
-<tr><td>304</td><td>Not modified (served from cache)</td></tr>
-<tr><td>404</td><td>Not found</td></tr>
-<tr><td>500</td><td>Internal server error</td></tr>
-</table>
+- **Client:** Web browsers such as Chrome, Edge and Firefox.
+- **Server:** A computer that hosts websites and web applications.
+- **HTTP:** Communication protocol used between the client and server.
 
-<h2>4. Observing Requests in Browser Developer Tools</h2>
-<ol>
-  <li>Open this page in Chrome/Edge and press <b>F12</b> (or Ctrl+Shift+I).</li>
-  <li>Open the <b>Network</b> tab and reload the page (F5).</li>
-  <li>Click a request in the list to see <b>Headers</b>, <b>Preview</b>, <b>Response</b> and <b>Timing</b>.</li>
-  <li>Note the Request URL, Request Method, Status Code, and Request/Response headers.</li>
-  <li>Use the filter buttons (Doc, CSS, JS, Img) to view requests by type.</li>
-</ol>
+**Program:**
 
-<h2>5. Live Demonstration</h2>
-<p>Click the button to send a request to this page and display the response details (works when the page is opened through http/https, e.g. GitHub Pages or a local server).</p>
-<button onclick="sendRequest()">Send GET Request</button>
-<pre id="out">Result will appear here...</pre>
+1. Open Google Chrome.
+2. Open the website: https://www.google.com
+3. Press F12 to open Developer Tools.
+4. Select the Network tab.
+5. Refresh the webpage.
+6. Observe the HTTP Requests and Responses.
 
-<script>
-async function sendRequest(){
-  var out=document.getElementById("out");
-  out.textContent="Sending request...";
-  try{
-    var start=performance.now();
-    var res=await fetch(location.href,{method:"GET"});
-    var time=(performance.now()-start).toFixed(1);
-    var text="Request URL : "+res.url+"\nMethod      : GET\nStatus      : "+res.status+" "+res.statusText+"\nTime        : "+time+" ms\n\nResponse Headers:\n";
-    res.headers.forEach(function(v,k){text+="  "+k+": "+v+"\n";});
-    out.textContent=text;
-  }catch(e){
-    out.textContent="Request failed: "+e.message+"\n(Open the page using http:// or https:// instead of file://)";
-  }
-}
-</script>
-</body>
-</html>
+**Output:**
+
+The Network tab displays HTTP requests made by the browser, along with information such as:
+- Request URL
+- Request Method
+- Status Code
+- Response Headers
+- Response Data
+
+**Result:**  
+Successfully understood Client-Server Architecture and observed HTTP Requests and Responses using Chrome Developer Tools.
