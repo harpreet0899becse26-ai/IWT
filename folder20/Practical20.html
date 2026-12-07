@@ -1,0 +1,145 @@
+# Practical 20 — Debugging a College Website Using Browser Developer Tools
+
+**File Name:** `Practical20.html`
+
+## Aim:
+To debug a college website using Browser Developer Tools by identifying and fixing alignment issues, broken links, and HTML/CSS errors, and validating the code.
+
+## Theory:
+
+Browser Developer Tools are built-in browser features used to inspect, debug, and test webpages.
+
+Important tools include:
+
+- **Elements Panel:** Inspects and edits HTML elements and CSS styles.
+- **Console Panel:** Displays JavaScript errors and warning messages.
+- **Network Panel:** Checks network requests and identifies failed resources.
+- **Sources Panel:** Helps inspect webpage source files.
+- **Responsive Design Mode:** Tests webpage layouts at different screen sizes.
+
+Debugging helps identify and correct errors to improve website functionality and appearance.
+
+## Program:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Website - Debugging</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+            border: 1px solid black;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College</h1>
+        <p>Welcome to Our College Website</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container" id="home">
+
+        <div class="card">
+            <h2>About Us</h2>
+            <p>ABC College provides quality education and learning opportunities.</p>
+        </div>
+
+        <div class="card" id="courses">
+            <h2>Our Courses</h2>
+            <p>BCA, B.Tech and MCA programmes are available.</p>
+        </div>
+
+    </div>
+
+    <div class="container" id="contact">
+        <div class="card">
+            <h2>Contact Us</h2>
+            <p>Email: info@abccollege.com</p>
+            <a href="https://www.google.com">Visit Google</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Created by Harpreet Kaur</p>
+    </footer>
+
+</body>
+</html>
+```
+
+## Output:
+
+The webpage displays:
+1. A dark blue header with the college name.
+2. A black navigation bar containing Home, Courses, and Contact links.
+3. Two content cards describing the college and its courses.
+4. A contact section with an external hyperlink.
+5. A dark blue footer displaying the creator's name.
+
+## Debugging Procedure:
+
+1. Open `Practical20.html` in Google Chrome.
+2. Press **F12** to open Developer Tools.
+3. Select the **Elements** panel to inspect HTML and CSS.
+4. Select the **Console** panel to check for errors.
+5. Select the **Network** panel to inspect resource loading and failed requests.
+6. Resize the browser to check the webpage layout.
+7. Correct any errors found in the HTML or CSS code.
+8. Validate the corrected HTML and CSS.
+
+## Result:
+
+Thus, a college webpage was developed and inspected using Browser Developer Tools to understand debugging, error detection, and webpage validation.
